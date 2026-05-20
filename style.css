@@ -1,0 +1,24 @@
+.rock-salt-regular {
+  font-family: "Rock Salt", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+}
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.background {
+ text-align: center;
+ background-color: #ebe534;
+
+}
+
+.h2 {
+text-decoration: underline;
+text-align: center;
+font-family: 72 Monospace;
+}
